@@ -3,7 +3,7 @@
 
 ## Branch name rules
 
-`<Username>-<type>`/`<short-description>`
+`<Username>`-`<type>`/`<short-description>`
 - **`<type>`** → category of the branch (see below)  
 - **`<short-description>`** → keywords describing the task, in **kebab-case** (`words-separated-by-dashes`)  
 
