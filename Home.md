@@ -29,3 +29,21 @@
 
 - **`test/`** → add or update tests  
   *Example:* `test/add-api-tests`  
+
+
+---
+
+## 🏗️ Architecture Diagram
+
+Below is the current architecture diagram of the project:
+
+![Architecture Diagram](./ArchitectureDiagram.png)
+
+<p align="center">
+  <img 
+    src="https://github.com/user-attachments/assets/bf3e917f-ba28-45ac-82d1-1ddca1ee7b7f" 
+    alt="Architecture Diagram" 
+    width="800"
+  />
+</p>
+
