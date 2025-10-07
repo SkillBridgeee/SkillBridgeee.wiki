@@ -1,4 +1,4 @@
-# Welcome to the SkillBridgeee wiki!
+![alt](url)# Welcome to the SkillBridgeee wiki!
 
 
 ## Branch name rules
@@ -39,7 +39,7 @@ Below is the current architecture diagram of the project:
 
 <p align="center">
   <img 
-    src="https://github.com/user-attachments/assets/bf3e917f-ba28-45ac-82d1-1ddca1ee7b7f" 
+    src="https://github.com/user-attachments/assets/74df8989-7c83-4108-ba25-5bff6700ecbc" 
     alt="Architecture Diagram" 
     width="800"
   />
