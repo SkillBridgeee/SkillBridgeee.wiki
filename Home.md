@@ -1,4 +1,4 @@
-![alt](url)# Welcome to the SkillBridgeee wiki!
+# Welcome to the SkillBridgeee wiki!
 
 
 ## Branch name rules
