@@ -45,3 +45,22 @@ Below is the current architecture diagram of the project:
   />
 </p>
 
+
+---
+
+## 📋 Scrum Process Documents
+
+### 🕒 Stand-up Meeting
+- [Stand-up Link](https://docs.google.com/spreadsheets/d/14jLoeYE5w8OioRP3Sm15ZNYVA-1ajLybuDtXCPSjc5s/edit?gid=1210004738#gid=1210004738)
+
+### 🔁 Team Retrospective
+- [Team Retrospective Link](https://docs.google.com/spreadsheets/d/1hy4GBwTOXRb_IYEhPGA0KiS4gvbGQAH1U76xp3KwfaE/edit?gid=0#gid=0)
+
+### 👤 Individual Retrospective
+- [Eren Bali](https://docs.google.com/spreadsheets/d/1FXKtVLavFFeMGVeenUv1SUTEPhgFt1OY1JQU07I42TY/edit?gid=269728849#gid=269728849)
+- [Link 2]()
+- [Link 3]()
+- [Link 4]()
+- [Link 5]()
+- [Link 6]()
+- [Link 7]()
