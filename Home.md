@@ -60,7 +60,7 @@ Below is the current architecture diagram of the project:
 - [Eren Bali](https://docs.google.com/spreadsheets/d/1FXKtVLavFFeMGVeenUv1SUTEPhgFt1OY1JQU07I42TY/edit?gid=269728849#gid=269728849)
 - [Sanem Sarioglu](https://docs.google.com/spreadsheets/d/1xANkHWsZir-Zi5e7jQ_1tjb2uWCXgCJWI9fYP00Yfrc/edit?gid=0#gid=0)
 - [Guillaume Lepin](https://docs.google.com/spreadsheets/d/1-9fjVcEcqzyMkBwdIyEZ1WaEQ6TpwK6YCW8AbNtr59o/edit?gid=0#gid=0)
-- [Nahuel Della Valle]()
+- [Nahuel Della Valle](https://docs.google.com/spreadsheets/d/1YPomnbQcJLCZK6iVmjnMvEae3tPl2LmLnBagLVPtw6M/edit?gid=1131953438#gid=1131953438)
 - [Nikita Karpachev](https://docs.google.com/spreadsheets/d/1IIwaObryqX7fHjZUZCIya7YUWPbHpkMl5NyjvXHXIF0/edit?gid=0#gid=0)
 - [Link 5]()
 - [Link 6]()
