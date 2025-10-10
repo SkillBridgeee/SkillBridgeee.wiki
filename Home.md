@@ -62,6 +62,6 @@ Below is the current architecture diagram of the project:
 - [Guillaume Lepin](https://docs.google.com/spreadsheets/d/1-9fjVcEcqzyMkBwdIyEZ1WaEQ6TpwK6YCW8AbNtr59o/edit?gid=0#gid=0)
 - [Nahuel Della Valle](https://docs.google.com/spreadsheets/d/1YPomnbQcJLCZK6iVmjnMvEae3tPl2LmLnBagLVPtw6M/edit?gid=1131953438#gid=1131953438)
 - [Nikita Karpachev](https://docs.google.com/spreadsheets/d/1IIwaObryqX7fHjZUZCIya7YUWPbHpkMl5NyjvXHXIF0/edit?gid=0#gid=0)
-- [Link 5]()
+- [Link 5](https://docs.google.com/spreadsheets/d/19uBxcXvKbM22nQ7WdIIXtbW7ydmm0TQIakVp77F8zBI/edit?gid=0#gid=0)
 - [Link 6]()
 - [Link 7]()
