@@ -63,5 +63,4 @@ Below is the current architecture diagram of the project:
 - [Nahuel Della Valle](https://docs.google.com/spreadsheets/d/1YPomnbQcJLCZK6iVmjnMvEae3tPl2LmLnBagLVPtw6M/edit?gid=1131953438#gid=1131953438)
 - [Nikita Karpachev](https://docs.google.com/spreadsheets/d/1IIwaObryqX7fHjZUZCIya7YUWPbHpkMl5NyjvXHXIF0/edit?gid=0#gid=0)
 - [Bjork Pedersen](https://docs.google.com/spreadsheets/d/19uBxcXvKbM22nQ7WdIIXtbW7ydmm0TQIakVp77F8zBI/edit?gid=0#gid=0)
-- [Link 6]()
-- [Link 7]()
+- [Alper Özyurt](https://docs.google.com/spreadsheets/d/1GoS-cQ9EU1hgj48Dxcve6bH85uZnLj8FDJbNIUazXB4/edit?gid=0#gid=0)
