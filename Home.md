@@ -48,6 +48,19 @@ Below is the current architecture diagram of the project:
 
 ---
 
+---
+
+## 🏗️ Database Structure
+
+Below is the current database structure of the project:
+
+<p align="center">
+  <img width="1088" height="522" alt="image" src="https://github.com/user-attachments/assets/cf32ae4b-9e72-442d-ae3a-479061a68aaa" />
+</p>
+
+
+---
+
 ## 📋 Scrum Process Documents
 
 ### 🕒 Stand-up Meeting
