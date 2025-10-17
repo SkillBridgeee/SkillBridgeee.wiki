@@ -39,7 +39,7 @@ Below is the current architecture diagram of the project:
 
 <p align="center">
   <img 
-    src="https://github.com/user-attachments/assets/74df8989-7c83-4108-ba25-5bff6700ecbc" 
+    src="https://github.com/user-attachments/assets/2de3e870-4a74-44f2-873e-d8d680878983" 
     alt="Architecture Diagram" 
     width="800"
   />
