@@ -95,11 +95,11 @@ Below is the current database structure of the project:
 
 ### ✅ User Stories
 
-- [ ] **As a new learner**, I want to sign up easily using my Google account and be guided through completing my profile, so that I can start using the platform right away with a complete and personalized account.  
-- [ ] **As a tutor**, I want to add listings with hourly rates and a description to my profile so learners can get to know me and book my lessons.  
-- [ ] **As a user**, I want to be able to log out to use a different account on the same device.  
-- [ ] **As a user**, I want to be able to edit my details after I create my account so I can change details if anything changes in my personal life.  
-- [ ] **As a tutor**, I want a clear, easy, and intuitive way to see my profile and listings so that I can get a quick overview of how my profile looks.
+- [x] **As a new learner**, I want to sign up easily using my Google account and be guided through completing my profile, so that I can start using the platform right away with a complete and personalized account.  
+- [x] **As a tutor**, I want to add listings with hourly rates and a description to my profile so learners can get to know me and book my lessons.  
+- [x] **As a user**, I want to be able to log out to use a different account on the same device.  
+- [x] **As a user**, I want to be able to edit my details after I create my account so I can change details if anything changes in my personal life.  
+- [x] **As a tutor**, I want a clear, easy, and intuitive way to see my profile and listings so that I can get a quick overview of how my profile looks.
 
 ---
 
