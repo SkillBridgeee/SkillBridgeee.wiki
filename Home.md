@@ -78,14 +78,14 @@ Below is the current database structure of the project:
 - [Bjork Pedersen](https://docs.google.com/spreadsheets/d/19uBxcXvKbM22nQ7WdIIXtbW7ydmm0TQIakVp77F8zBI/edit?gid=0#gid=0)
 - [Alper Özyurt](https://docs.google.com/spreadsheets/d/1GoS-cQ9EU1hgj48Dxcve6bH85uZnLj8FDJbNIUazXB4/edit?gid=0#gid=0)
 
-# 🧩 Epic: User Authentication and Profiles
+## 🧩 Epic: User Authentication and Profiles
 
 > **Epic Description:**  
 > This epic focuses on enabling users (both learners and tutors) to create, manage, and personalize their accounts. It ensures an intuitive onboarding experience, secure authentication, and profile management features for all user types.
 
 ---
 
-## 🎯 Goals
+### 🎯 Goals
 - Provide a smooth onboarding process for new users.  
 - Enable tutors to showcase their offerings with listings and rates.  
 - Allow all users to manage and update their profile information easily.  
@@ -93,7 +93,7 @@ Below is the current database structure of the project:
 
 ---
 
-## ✅ User Stories
+### ✅ User Stories
 
 - [ ] **As a new learner**, I want to sign up easily using my Google account and be guided through completing my profile, so that I can start using the platform right away with a complete and personalized account.  
 - [ ] **As a tutor**, I want to add listings with hourly rates and a description to my profile so learners can get to know me and book my lessons.  
@@ -103,7 +103,7 @@ Below is the current database structure of the project:
 
 ---
 
-## 📋 Acceptance Criteria
+### 📋 Acceptance Criteria
 - Users can sign up and log in using Google authentication.  
 - Users can log out securely.  
 - Users can edit and update their profile information.  
