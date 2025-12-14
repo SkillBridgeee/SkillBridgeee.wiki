@@ -360,4 +360,43 @@ This page documents all epics and user stories for the SkillBridgeee project, or
 
 ---
 
+## 🧩 Epic 7: Offline Support
+
+> **Epic Description:**  
+> Leverage Firebase Firestore's built-in offline persistence to enable users to access cached data without internet connection. The app implements connectivity detection and graceful handling of offline states across all repositories.
+
+### 🎯 Goals
+- Utilize Firestore's automatic offline caching
+- Implement connectivity detection across all repositories
+- Provide graceful degradation when offline
+- Support read operations from cache when disconnected
+- Prevent destructive operations while offline
+
+### ✅ Current Implementation Status
+
+#### Implemented Features
+
+- [x] **Connectivity Detection**:  All repositories (Booking, Listing, Rating, Profile) include `isOnline()` method to check network status
+  - Checks for WiFi, Cellular, and Ethernet connections
+  - Uses Android's ConnectivityManager for real-time network status
+
+- [x] **Firestore Cache-First Strategy**: Conversations repository uses cache-first approach
+  ```kotlin
+  // Prefer CACHE first, fallback to SERVER
+  convRef.get(Source.CACHE).await()
+  ```
+
+- [x] **Offline Operation Protection**: Write operations are blocked when offline
+  - Bookings cannot be created/updated offline
+  - Prevents data inconsistencies
+  - Clear error messages inform users of offline state
+
+- [x] **Automatic Data Persistence**:  Firestore automatically caches: 
+  - User profiles
+  - Listings (proposals and requests)
+  - Bookings
+  - Conversations and messages
+  - Ratings and reviews
+
+
 [← Back to Scrum Documents](Scrum-Documents) | [Back to Home →](Home)
