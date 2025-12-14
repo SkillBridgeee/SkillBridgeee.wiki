@@ -1,73 +1,46 @@
-# Welcome to the SkillBridgeee wiki!
+# Welcome to the SkillBridge Wiki!  🎓
 
+Welcome to the official wiki for **SkillBridge**, a peer-to-peer learning marketplace connecting students. 
 
-## Branch name rules
+## 📚 Wiki Navigation
 
-`<Username>`-`<type>`/`<short-description>`
-- **`<type>`** → category of the branch (see below)  
-- **`<short-description>`** → keywords describing the task, in **kebab-case** (`words-separated-by-dashes`)  
+### Development Guidelines
+- **[Branch Naming Rules](Branch-Naming-Rules)** - Learn our Git branch naming conventions
+- **[Architecture Overview](Architecture-Overview)** - View the system architecture diagram
 
+### Database & Design
+- **[Database Structure](Database-Structure)** - Understand our Firestore data model
+- **[Figma Design](https://www.figma.com/design/KLu1v4Q1ahcIgpufrbxQCV/SkillBridge-mockup)** - View our design mockups
 
----
+### Scrum & Process
+- **[Scrum Documents](Scrum-Documents)** - Access stand-ups, retrospectives, and sprint planning
+- **[Epics & User Stories](Epics-and-User-Stories)** - View project epics and user stories
 
-### 🔹 Branch Types
-
-- **`feature/`** → new feature  
-  *Example:* `feature/add-authentication`  
-
-- **`bugfix/`** or **`fix/`** → fixing a non-critical bug  
-  *Example:* `fix/fix-header-display`  
-
-- **`hotfix/`** → urgent fix in production  
-  *Example:* `hotfix/login-security`  
-
-- **`chore/`** → technical tasks (dependencies, configs, cleanup)  
-  *Example:* `chore/update-dependencies`  
-
-- **`docs/`** → documentation updates  
-  *Example:* `docs/update-readme`  
-
-- **`test/`** → add or update tests  
-  *Example:* `test/add-api-tests`  
-
+### Project Information
+- **[Main Repository](https://github.com/SkillBridgeee/SkillBridgeee)** - Access the codebase
+- **[README](https://github.com/SkillBridgeee/SkillBridgeee/blob/main/README.md)** - Project overview and setup
 
 ---
 
-## 🏗️ Architecture Diagram
+## 🚀 Quick Links
 
-Below is the current architecture diagram of the project:
-
-<p align="center">
-  <img 
-    src="https://github.com/user-attachments/assets/2de3e870-4a74-44f2-873e-d8d680878983" 
-    alt="Architecture Diagram" 
-    width="800"
-  />
-</p>
-
+- [Open Issues](https://github.com/SkillBridgeee/SkillBridgeee/issues)
+- [Pull Requests](https://github.com/SkillBridgeee/SkillBridgeee/pulls)
+- [Project Board](https://github.com/orgs/SkillBridgeee/projects)
 
 ---
 
+## 👥 Team Members
+
+- **Eren Bali** - [@EBali2003](https://github.com/EBali2003)
+- **Sanem Sarioglu** - [@SanemSarioglu](https://github.com/SanemSarioglu)
+- **Guillaume Lepin** - [@guillaumelepin](https://github.com/guillaumelepin)
+- **Nahuel Della Valle** - [@nahueldv](https://github.com/nahueldv)
+- **Nikita Karpachev** - [@Zay1939](https://github.com/Zay1939)
+- **Bjork Pedersen** - [@bjlpedersen](https://github.com/bjlpedersen)
+- **Alper Özyurt** - [@NedenSinir](https://github.com/NedenSinir)
+
 ---
-
-## 🏗️ Database Structure
-
-Below is the current database structure of the project:
-
-<p align="center">
-  <img width="1088" height="522" alt="image" src="https://github.com/user-attachments/assets/cf32ae4b-9e72-442d-ae3a-479061a68aaa" />
-</p>
-
-
----
-
-## 📋 Scrum Process Documents
-
-### 🕒 Stand-up Meeting
-- [Stand-up Link](https://docs.google.com/spreadsheets/d/14jLoeYE5w8OioRP3Sm15ZNYVA-1ajLybuDtXCPSjc5s/edit?gid=1210004738#gid=1210004738)
-
-### 🔁 Team Retrospective
-- [Team Retrospective Link](https://docs.google.com/spreadsheets/d/1hy4GBwTOXRb_IYEhPGA0KiS4gvbGQAH1U76xp3KwfaE/edit?gid=0#gid=0)
 
 ### 👤 Individual Retrospective
 - [Eren Bali](https://docs.google.com/spreadsheets/d/1FXKtVLavFFeMGVeenUv1SUTEPhgFt1OY1JQU07I42TY/edit?gid=269728849#gid=269728849)
@@ -78,36 +51,4 @@ Below is the current database structure of the project:
 - [Bjork Pedersen](https://docs.google.com/spreadsheets/d/19uBxcXvKbM22nQ7WdIIXtbW7ydmm0TQIakVp77F8zBI/edit?gid=0#gid=0)
 - [Alper Özyurt](https://docs.google.com/spreadsheets/d/1GoS-cQ9EU1hgj48Dxcve6bH85uZnLj8FDJbNIUazXB4/edit?gid=0#gid=0)
 
-## 🧩 Epic: User Authentication and Profiles
-
-> **Epic Description:**  
-> This epic focuses on enabling users (both learners and tutors) to create, manage, and personalize their accounts. It ensures an intuitive onboarding experience, secure authentication, and profile management features for all user types.
-
----
-
-### 🎯 Goals
-- Provide a smooth onboarding process for new users.  
-- Enable tutors to showcase their offerings with listings and rates.  
-- Allow all users to manage and update their profile information easily.  
-- Support secure login and logout functionality.
-
----
-
-### ✅ User Stories
-
-- [x] **As a new learner**, I want to sign up easily using my Google account and be guided through completing my profile, so that I can start using the platform right away with a complete and personalized account.  
-- [x] **As a tutor**, I want to add listings with hourly rates and a description to my profile so learners can get to know me and book my lessons.  
-- [x] **As a user**, I want to be able to log out to use a different account on the same device.  
-- [x] **As a user**, I want to be able to edit my details after I create my account so I can change details if anything changes in my personal life.  
-- [x] **As a tutor**, I want a clear, easy, and intuitive way to see my profile and listings so that I can get a quick overview of how my profile looks.
-
----
-
-### 📋 Acceptance Criteria
-- Users can sign up and log in using Google authentication.  
-- Users can log out securely.  
-- Users can edit and update their profile information.  
-- Tutors can add and manage their listings from their profile page.  
-- Profile views are responsive and easy to navigate for both learners and tutors.
-
-
+*Last updated: December 2025*
