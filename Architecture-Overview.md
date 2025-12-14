@@ -17,7 +17,7 @@ SkillBridge follows a modern mobile architecture pattern with a cloud-based back
 ## 📱 Frontend Layer (Android App)
 
 ### Technology Stack
-- **Language:** Kotlin (99.8%)
+- **Language:** Kotlin
 - **UI Framework:** Jetpack Compose
 - **Architecture Pattern:** MVVM (Model-View-ViewModel)
 - **Navigation:** Jetpack Navigation Compose
@@ -198,15 +198,6 @@ app/
 3. **Code Review** → Pull Request
 4. **Merge** → Main branch
 5. **Deploy** → Firebase (automatic)
-
----
-
-## 📈 Scalability Considerations
-
-- Firestore scaling for large user base
-- Cloud Functions auto-scaling
-- CDN for static assets
-- Database sharding strategy (future)
 
 ---
 
