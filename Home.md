@@ -35,7 +35,7 @@ Welcome to the official wiki for **SkillBridge**, a peer-to-peer learning market
 - **Eren Bali** - [@EBali2003](https://github.com/EBali2003)
 - **Sanem Sarioglu** - [@SanemSarioglu](https://github.com/SanemSarioglu)
 - **Guillaume Lepin** - [@guillaumelepin](https://github.com/guillaumelepin)
-- **Nahuel Della Valle** - [@nahueldv](https://github.com/nahueldv)
+- **Nahuel Della Valle** - [@nahuelArthur](https://github.com/nahuelArthur)
 - **Nikita Karpachev** - [@Zay1939](https://github.com/Zay1939)
 - **Bjork Pedersen** - [@bjlpedersen](https://github.com/bjlpedersen)
 - **Alper Özyurt** - [@NedenSinir](https://github.com/NedenSinir)
