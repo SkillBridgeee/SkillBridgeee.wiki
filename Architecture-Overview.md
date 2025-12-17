@@ -5,12 +5,9 @@
 SkillBridge follows a modern mobile architecture pattern with a cloud-based backend. 
 
 <p align="center">
-  <img 
-    src="https://github.com/user-attachments/assets/2de3e870-4a74-44f2-873e-d8d680878983" 
-    alt="Architecture Diagram" 
-    width="800"
-  />
+<img width="1888" height="846" alt="Architecture Diagram4" src="https://github.com/user-attachments/assets/88306326-3c22-4abd-ba4b-ec1b536c2e09" />
 </p>
+
 
 ---
 
