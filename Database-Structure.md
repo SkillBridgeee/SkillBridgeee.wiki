@@ -8,7 +8,7 @@ Our database is built on Google Cloud Firestore, a NoSQL document database.
   <img width="1088" height="522" alt="Database Structure Diagram" src="https://github.com/user-attachments/assets/cf32ae4b-9e72-442d-ae3a-479061a68aaa" />
 </p>
 
-CHECK THE ARCHITECTURE DIAGRAM. THIS IS JUST FOR THE TEAM TO UNDERSTAND IN THE PREVIOUS PAGE
+CHECK THE ARCHITECTURE DIAGRAM IN THE PREVIOUS PAGE. THIS IS JUST FOR THE TEAM TO UNDERSTAND
 
 ---
 
